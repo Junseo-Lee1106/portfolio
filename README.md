@@ -35,9 +35,12 @@ A multi-phase geospatial analysis (MCDA) to identify optimal mobile clinic deplo
 ---
 
 ## 🖼️ Key Visualizations
-*(이미지를 `images/` 폴더에 넣고 경로만 맞추면 됩니다)*
-- `images/tinghir_p3_vs_p4_comparison.png` — Elevation-based UV vs. Refined UV & Top 10 Overlap
-- `images/tinghir_phase4_sites_zoom_roads.png` — Close-up of Core 1–5 & Valley A, B with OSM Road Network
+
+### Elevation-based UV vs. Refined UV & Top 10 Overlap
+![Elevation-based UV vs. Refined UV](images/tinghir_p3_vs_p4_comparison.png)
+
+### Close-up of Core 1–5 & Valley A, B with OSM Road Network
+![Close-up of Core 1-5 and Valley A, B with OSM Road Network](images/tinghir_phase4_sites_zoom_roads.png)
 
 ---
 
