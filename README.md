@@ -1,4 +1,4 @@
-# AtlasUV: Geospatial Optimization of Mobile Ophthalmic Clinics in Tinghir, Morocco
+# OV-Index: Geospatial Optimization of Ophthalmic ODA Projects in Tinghir, Morocco
 
 A multi-phase geospatial analysis (MCDA) to identify optimal mobile clinic deployment sites in **Tinghir Province (Drâa-Tafilalet, Morocco)**, integrating UV exposure, healthcare accessibility, population density, terrain slope, and road network constraints.
 
