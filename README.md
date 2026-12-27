@@ -62,4 +62,4 @@ A multi-phase geospatial analysis (MCDA) to identify optimal mobile clinic deplo
 - Read the full analysis walkthrough: `[https://blog.naver.com/notacommonthinker/224527326762]`
 
 ## 📬 Contact
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junseolee1106/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/junseolee1106/)
