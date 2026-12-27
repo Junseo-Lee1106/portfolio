@@ -12,6 +12,7 @@ A multi-phase geospatial analysis (MCDA) to identify optimal mobile clinic deplo
 ---
 
 ## 🗂️ Methodology (Phase 1–4)
+[Methodology (노트북 파일 보기)](https://github.com/Junseo-Lee1106/portfolio/tree/main/methodology)
 1. **Phase 1–2 (Baseline Priority Index):** Grid-based (`0.02°`) scoring using elevation-derived UV risk and distance to hospitals/ophthalmic specialists (Baseline 50/30/20 vs. Equal weight sensitivity check).
 2. **Phase 3 (Hotspot Scoring):** Integrated high-resolution **WorldPop** population density to identify top 10 mobile clinic targets.
 3. **Phase 4 (Refined UV & Field Accessibility):**
